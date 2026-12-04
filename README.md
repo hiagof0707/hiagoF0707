@@ -75,4 +75,4 @@
 
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0096c7,50:3c096c,100:d90429&height=120&section=footer" />
-</div>
+</div>   
